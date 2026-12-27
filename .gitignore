@@ -1,0 +1,9 @@
+/CMakeLists.txt
+/cmake-build-debug
+
+# IDE settings
+.idea/
+*.iml
+
+# macOS
+.DS_Store
